@@ -1,1 +1,11 @@
-Welcome to the SamDrucker wiki!
+# What is SamDrucker?
+
+SamDrucker is a collection of small components which create a centralized list of all packages on all hosts
+
+Each components is designed to be:
+
+* small
+* simple
+* easily written
+* flexiable
+* few, if any, dependencies
