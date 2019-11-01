@@ -10,4 +10,4 @@ Each components is designed to be:
 * flexiable
 * few, if any, dependencies
 
-Data is fed into the [database](database) by posting a [JSON data structure](JSON) to a web service.
+Data is fed into the [database](Database-tables) by posting a [JSON data structure](JSON) to a web service.
