@@ -9,3 +9,5 @@ Each components is designed to be:
 * easily written
 * flexiable
 * few, if any, dependencies
+
+Data is fed into the database by posting a JSON data structure to a web service.
