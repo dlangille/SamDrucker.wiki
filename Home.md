@@ -11,3 +11,5 @@ Each components is designed to be:
 * few, if any, dependencies
 
 Data is fed into the [database](Database-tables) by posting a [JSON data structure](JSON) to a web service.
+
+The goal, [simple queries](Sample-queries) to pull data out.
